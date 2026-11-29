@@ -7,10 +7,7 @@ date:   2026-11-29 08:55
 LLMs are a wonderful technology that lets me turn dumb, difficult, but technically
 possible ideas into dumb but functional proofs of concept. 
 
-It occurred to me when I was working on [Optical Endgame](https://opticalendgame.jayd.ml/)
-- my petitions to the Library of Congress to allow circumventing DRM on optical media
-in some situations - that a web browser should have everything it needs to decode
-and play DVD, Blu-ray, and 4K UHD Blu-ray in the browser:
+It occurred to me when I was working on [Optical Endgame](https://opticalendgame.jayd.ml/) (my petitions to the Library of Congress to allow circumventing DRM on optical media) that a web browser should have everything it needs to decode and play DVD, Blu-ray, and 4K UHD Blu-ray in the browser:
 
 - WebAssembly allows you to use existing `libbluray` and `libdvdread` to parse
   the disc's filesystem and issue SCSI commands
