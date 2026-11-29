@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Laserweb: Playing 4K UHD Blu-ray Discs in your browser"
+title:  "Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser"
 date:   2026-11-29 08:55
 ---
 
