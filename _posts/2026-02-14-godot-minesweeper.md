@@ -8,7 +8,7 @@ date:   2026-02-14 13:00
 
 <img src="/assets/posts/2026-02-14-godot-minesweeper/screenshot.png">
 
-[Play the game at minesweeper.jayd.ml!](https://minesweeker.jayd.ml)
+[Play the game at minesweeper.jayd.ml!](https://minesweeper.jayd.ml)
 
 [See the AGPL source code here!](https://github.com/jaydenmilne/godot-minesweeper)
 
