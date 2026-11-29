@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Laserweb: Playing 4K UDH Blu-ray in your browser"
+title:  "Laserweb: Playing 4K UDH Blu-ray Discs in your browser"
 date:   2026-11-29 08:55
 ---
 
