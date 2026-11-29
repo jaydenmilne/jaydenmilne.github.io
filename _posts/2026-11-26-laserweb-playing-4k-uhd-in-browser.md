@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Laserweb: Playing 4K UDH Blu-ray Discs in your browser"
+title:  "Laserweb: Playing 4K UHD Blu-ray Discs in your browser"
 date:   2026-11-29 08:55
 ---
 
@@ -63,7 +63,7 @@ describing how DRM is blocking reasonable and lawful use of media they paid for.
 
 > **If any of the following applies to you, please reach out to me at opticalendgame@jayd.ml! ASAP**
 
-* Did you ever play Ultra High Definition (UHD) 4K Blu-rays on PC via CyberLink PowerDVD or Corel WinDVD UDH BD?
+* Did you ever play Ultra High Definition (UHD) 4K Blu-rays on PC via CyberLink PowerDVD or Corel WinDVD UHD BD?
 * Do you own discs that you can't play on your computer without VLC - like on ChromeOS, SteamOS, Linux, Mac OS, Android, iOS, iPad OS?
 * Do you have discs that are actively failing (like Stranger Things box sets) where you need to make a personal backup?
 * Did you buy a disc with a digital movie code that didn't work or was later revoked (like what Funimation did)?
