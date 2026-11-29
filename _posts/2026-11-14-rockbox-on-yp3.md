@@ -282,11 +282,10 @@ sanity check for me.
 
 <img alt="frequency response" src="/assets/posts/2026-11-14-rockbox-on-yp3/fr.png">
 
-<details>
-<summary>More charts that I don't understand</summary>
+#### More charts that I don't understand
+
 <img alt="Harmonic distortion vs fundemental frequency" src="/assets/posts/2026-11-14-rockbox-on-yp3/hd_freq.png">
 <img alt="total harmonic distortion vs level" src="/assets/posts/2026-11-14-rockbox-on-yp3/thdn_level.png">
-</details>
 
 ### The Hardest Parts
 
