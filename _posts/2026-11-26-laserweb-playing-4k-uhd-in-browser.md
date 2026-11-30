@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser"
+title:  "Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser and Android and ChromeOS"
 date:   2026-11-29 08:55
 ---
 
@@ -44,7 +44,8 @@ On:
 - On Linux, Windows 10, ChromeOS, MacOS
 - On a 9 year old Galaxy Tab S3 running Android
 - iPhone 12 on iOS 27
-- Moto G 2021 running latest LineageOS
+- Moto G 2021 running latest LineageOS via browser/rpi
+- Same moto G but running the native APK
 
 I was impressed with how few changes `libbluray` and `libdvdread` needed to work
 in a browser remotely over a network. That points to excellent library design. Most
@@ -103,6 +104,13 @@ I also did have it test running Laserweb in ChromeOS's linux VM, by using USB
 forwarding from ChromeOS host. This worked with minor modifications - the VM's
 kernel doesn't have the drivers to create `/dev/sr0`, but since we're interacting
 with the drive on such a low SCSI level it worked with minor modifications.
+## Android
+
+I had the LLM whip up a little android APK too. That way you can plug the drive
+in to a USB-C port (and power it externally), the app registers as a handler
+for that specific drive, and runs laserwebd rootless and the UI in a webview.
+
+Tested with 1080p Blu-ray and a DVD; 4k HEVC *should* work but my test phone doesn't support it.
 
 ## Encrypted Commercial Discs
 
